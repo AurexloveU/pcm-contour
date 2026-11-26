@@ -1,0 +1,15 @@
+{
+  "name": "pcm-contour",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Frame-by-frame dominant pitch and energy analysis for local PCM audio.",
+  "type": "module",
+  "exports": "./src/contour.mjs",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/demo.mjs"
+  }
+}
